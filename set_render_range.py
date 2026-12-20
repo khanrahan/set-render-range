@@ -2,13 +2,13 @@
 Script Name: Set Render Range
 Written by: Kieran Hanrahan
 
-Script Version: 2.0.0
-Flame Version: 2022
+Script Version: 3.0.0
+Flame Version: 2025
 
 URL: http://github.com/khanrahan/set-render-range
 
 Creation Date: 02.05.24
-Update Date: 03.11.25
+Update Date: 12.20.26
 
 Description:
 
@@ -37,7 +37,7 @@ from typing import Any
 import flame
 
 TITLE = 'Set Render Range'
-VERSION_INFO = (2, 0, 0)
+VERSION_INFO = (3, 0, 0)
 VERSION = '.'.join(str(num) for num in VERSION_INFO)
 TITLE_VERSION = f'{TITLE} v{VERSION}'
 MESSAGE_PREFIX = '[PYTHON]'
@@ -98,7 +98,7 @@ def get_batch_custom_ui_actions() -> list[dict[str, Any]]:
         'name': 'Set Render Range to Current Frame',
         'isVisible': scope_selection_batch,
         'execute': set_to_current_frame,
-        'minimumVersion': '2022.0.0.0'
+        'minimumVersion': '2025.0.0.0'
     }
     menu = {'name': menu_name, 'actions': [action]}
     return [menu]
