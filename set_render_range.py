@@ -77,14 +77,17 @@ def scope_selection_batch(selection: tuple[object, ...]) -> bool:
         selection: Tuple of selected Flame objects to validate.
 
     Returns:
-        True if all items are PyRenderNode or PyWriteFileNode objects.
+        True if the selection is not empty and all items are PyRenderNode or
+        PyWriteFileNode objects.
     """
     valid_objects = (
         flame.PyRenderNode,
         flame.PyWriteFileNode,
     )
 
-    return all(isinstance(item, valid_objects) for item in selection)
+    return bool(selection) and all(
+        isinstance(item, valid_objects) for item in selection
+    )
 
 
 def get_batch_custom_ui_actions() -> list[dict[str, Any]]:
