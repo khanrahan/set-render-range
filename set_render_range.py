@@ -12,12 +12,13 @@ Update Date: 03.11.25
 
 Description:
 
-    Set render range of selected Render or Write File nodes to the current frame.
+    Set render range of selected Render or Write File nodes to the current
+    frame.
 
 Menus:
 
-    Right-click selected nodes in the Batch schematic --> Edit... -> Set Render Range to
-    Current Frame
+    Right-click selected nodes in the Batch schematic > Edit... >
+        Set Render Range to Current Frame
 
 To Install:
 
